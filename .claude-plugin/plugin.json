@@ -1,0 +1,7 @@
+{
+  "name": "jira-kickoff",
+  "version": "0.1.0",
+  "description": "Kick off a Jira issue: pick assignee, fork a convention-named branch, move issues to In Progress, and start building it.",
+  "author": { "name": "Andriy Marchuk" },
+  "keywords": ["jira", "git", "branch", "workflow"]
+}

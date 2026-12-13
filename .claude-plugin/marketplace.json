@@ -1,0 +1,11 @@
+{
+  "name": "jira-kickoff",
+  "owner": { "name": "Andriy Marchuk" },
+  "plugins": [
+    {
+      "name": "jira-kickoff",
+      "source": "./",
+      "description": "Kick off a Jira issue: branch, statuses, and implementation in one command."
+    }
+  ]
+}
