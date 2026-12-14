@@ -17,7 +17,7 @@ It fetches the issue, asks whose work to pick up, forks a branch named after the
 ## Install
 
 ```
-/plugin marketplace add <your-github-user>/jira-kickoff
+/plugin marketplace add Andy1391/jira-kickoff
 /plugin install jira-kickoff@jira-kickoff
 ```
 
