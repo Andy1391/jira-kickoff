@@ -46,7 +46,7 @@ Or just say "kick off WU-1951" / "start jira task WU-1951".
    | Epic | `epic` |
    | everything else | `task` |
 
-   Title is lowercased, non-alphanumerics become `_`, max 80 characters, cut on a word boundary.
+   Leading department tags like `[BE]` / `[FE]` are dropped; the title is lowercased, non-alphanumerics become `_`, max 80 characters, cut on a word boundary.
    Example: `story/WU-1951_delete_users_from_the_system`.
    Uncommitted changes and existing branch names are asked about, never overwritten.
 5. **Move statuses** to In Progress — only after the branch exists. Already started or done issues are skipped; if your workflow has no "In Progress", it asks which transition to use.

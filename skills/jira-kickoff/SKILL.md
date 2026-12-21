@@ -56,7 +56,7 @@ Remember the resolved base ref exactly (`origin/<name>` or local `<name>`).
 | Task, Sub-task, Improvement, anything else | `task` |
 
 Title from the issue summary:
-1. If the summary starts with user-story boilerplate, strip it: leading "As a/an <role>," and "I want (to) / I need (to) / I'd like to / be able to", and any trailing "so that …" clause. Keep the action part.
+1. If the summary starts with department tags in square brackets (`[BE]`, `[FE]`, `[QA]`, `[iOS]`, several in a row like `[BE][API]` or `[BE] [FE]`), drop them all with the spaces/separators (`-`, `:`, `|`) right after them; they never go into the branch name. Only leading tags: brackets later in the summary are ordinary text. Then, if the summary starts with user-story boilerplate, strip it: leading "As a/an <role>," and "I want (to) / I need (to) / I'd like to / be able to", and any trailing "so that …" clause. Keep the action part.
 2. Lowercase. Transliterate accents to ASCII where obvious (`é`→`e`); replace any other non-ASCII character with a space (not nothing, so words stay apart).
 3. Every run of characters outside `[a-z0-9]` becomes a single `_`.
 4. Trim leading/trailing `_`.
@@ -68,6 +68,8 @@ Examples:
 - Story `WU-1951` "Delete users from the system" → `story/WU-1951_delete_users_from_the_system`
 - Bug `AB-7` `Fix "login" — 2FA & SSO!` → `bug/AB-7_fix_login_2fa_sso`
 - Story `LP-12` "As an administrator I want to bulk export user activity logs to CSV" → `story/LP-12_bulk_export_user_activity_logs_to_csv`
+- Task `WU-2040` "[BE] Update invoice info" → `task/WU-2040_update_invoice_info`
+- Sub-task `WU-2041` "[FE][Admin] - Fix [beta] badge colour" → `task/WU-2041_fix_beta_badge_colour`
 - Sub-task `CRM-88` "API: add /v2/users endpoint (pagination)" → `task/CRM-88_api_add_v2_users_endpoint_pagination`
 
 Ask: "Use this branch name?" with options "Yes" / "Edit" (typed). For an edited name, keep `<type>/<KEY>_` as given and re-apply rules 2–7 to the title part only.
